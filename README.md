@@ -87,3 +87,7 @@ If you enabled **Launch at Login**, turn it off from the menu bar before deletin
 | `WindowFocus.swift` | Unminimizes, raises and activates the chosen window |
 
 It uses one private API, `_AXUIElementGetWindow`, to match Accessibility windows to their window ids. This is widely used by window managers and has been stable for years, but it is the reason OptionTab cannot ship in the Mac App Store.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
