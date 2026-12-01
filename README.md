@@ -2,7 +2,7 @@
 
 A small Windows-style window switcher for macOS. Press **Option+Tab** to see every open window, across all apps, with a live preview, and jump straight to the one you want.
 
-macOS's built-in Cmd+Tab switches between apps, not windows, and shows no previews. OptionTab does only that one thing, in a few hundred lines of Swift.
+It is meant for people coming from Windows who miss Alt+Tab. macOS's built-in Cmd+Tab switches between apps, not windows, and shows no previews, so with several windows of the same app open you can't jump to a specific one. OptionTab brings back the Windows behavior, and does only that one thing, in a few hundred lines of Swift.
 
 ## Usage
 
